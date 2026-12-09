@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Orlando Santiago's WDD 130 client/developer team project report.">
+    <meta name="author" content="Orlando Santiago III">
+    <title>Client Report | Orlando Santiago | WDD 130</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="OS monogram logo" width="64" height="64">
+        <div>
+            <h1>Orlando Santiago</h1>
+            <p>WDD 130 &middot; Web Portfolio</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="wwr/index.html">WWR</a></li>
+            <li><a href="ice.html">ICE</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="client_report.html" class="active" aria-current="page">Client Report</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="page-intro">
+            <p>Home / Client Report</p>
+            <h2>Client / Developer Team Project Report</h2>
+            <p>This report covers my three roles in the WDD 130 team project. I was the client for my own site,
+                NetLab Hub. I was the lead developer for Cathy Bisschoff's site, Quiet Space. I was a junior developer
+                on two other teams: Jared Harper's Starforge Knights and Austin Stewart's Stewart Cyber portfolio. All
+                four sites are complete and published on GitHub Pages.</p>
+        </section>
+
+        <!-- ================= CLIENT ================= -->
+        <section class="report-section">
+            <h2>Client Report</h2>
+            <p class="site-link">Site: <a href="https://dingusmckpringus.github.io/wdd130-DingusMckPringus/">NetLab Hub &ndash; Learn Networking by Doing</a></p>
+            <p>Dev team: Nadia Rangel (lead developer), Courtney Berry and Derrick McConnell (junior developers)</p>
+
+            <h3>How did you decide what content and images to use for your site plan?</h3>
+            <p>I built my site plan around something I know well. I work in network engineering and I am studying for
+                my CCNA, so I planned NetLab Hub as a site where people learn networking by doing hands-on labs instead
+                of only reading theory. I started with the audience, which is beginners and certification students,
+                and then decided what they would need: a home page that explains the idea, pages that describe the
+                labs, and resources to keep learning. For images, I chose network equipment and lab setups so the site
+                would look technical but clean. I wrote the text myself so the developers had real content to work with
+                and did not need placeholder text.</p>
+
+            <h3>How did you communicate with your developer? Were there any issues with communication?</h3>
+            <p>I communicated with Nadia through Microsoft Teams. At the start I sent her my site plan, wireframe,
+                content, and images. During the HTML week I reviewed the published pages to check that the content was
+                in the right place and had no typos, and I answered questions from the team. During the CSS week I
+                reviewed the styled version and gave feedback. There were no major communication problems. Keeping
+                everything in one Teams chat meant questions and files were easy to find and answers came back
+                quickly.</p>
+
+            <h3>Did your developer meet your expectations for your site?</h3>
+            <p>Yes. The team turned my site plan into a finished three-page site that matches the content and the
+                technical look I wanted. The pages share one stylesheet, so the navigation, colors, and fonts are
+                consistent from page to page, and the site was published on time.</p>
+
+            <h3>What will you do differently next time you hire a team to do a project for you?</h3>
+            <p>Next time I will have every image and piece of text finalized and organized in folders before the first
+                week of development. I will also put exact details in my plan: hex color codes, font names, and image
+                sizes. This project showed me that the more specific the client is up front, the less the developers
+                have to guess and the fewer revisions everyone needs.</p>
+        </section>
+
+        <!-- ================= LEAD DEVELOPER ================= -->
+        <section class="report-section">
+            <h2>Lead Developer Report</h2>
+            <p class="site-link">Site: <a href="https://dingusmckpringus.github.io/wdd130-bisschoff/">Quiet Space &ndash; Cathy Bisschoff's Site</a></p>
+            <p>Client: Cathy Bisschoff &middot; Junior developers: George Gengzhi and Logan Brown</p>
+
+            <h3>How did you manage your development team and communicate the tasks for your junior devs?</h3>
+            <p>I started by reading Cathy's site plan and wireframe and breaking the site into three pages. I built
+                the home page myself, with its header, navigation, hero section, and the "Before and After" and "Photo
+                and Words" content cards, and I assigned one child page each to George and Logan. I created the
+                wdd130-bisschoff repository, set up the folder structure (images and styles folders and a single shared
+                stylesheet), and added both junior developers as collaborators. Following the project rules, I did not
+                give the client access. In our Teams chat I told each junior developer which page was theirs, what to
+                name the file, and that every page had to link the same stylesheet and use the same header, nav, and
+                footer as the home page. After they pushed their pages, I opened each one on the live site to check
+                that the navigation links worked and that the styling matched the home page.</p>
+
+            <h3>How did you communicate with your client? Were there any issues?</h3>
+            <p>I kept in touch with Cathy through Microsoft Teams. When the HTML structure was published, I sent her
+                the link so she could check the content and wording. When the CSS was finished, I let her know the site
+                had been updated and asked for her feedback. She reviewed it and told me it looked good. There were no
+                major issues. Sending her the live link at each stage meant she always saw the current version and
+                never had to imagine it.</p>
+
+            <h3>How did you handle publishing your client's site and sharing it with the client?</h3>
+            <p>I turned on GitHub Pages for the repository and deployed from the main branch root. After every push I
+                waited for the Pages deployment to finish and then opened the live URL to confirm the changes had
+                actually gone through, because sometimes the site takes a minute to update. Once I confirmed it, I sent
+                Cathy the link on Teams. I shared only the published URL with her, never the repository.</p>
+
+            <h3>How was your experience with managing your site with GitHub?</h3>
+            <p>It was the most valuable part of the lead role. With three people editing one project, our workflow was
+                simple: pull the latest changes before starting, work only on your own page, then commit and push. The
+                shared stylesheet was the one file everyone touched, so I asked the team to add their page styles in
+                their own labeled section at the bottom instead of editing the existing rules. That kept us from
+                overwriting each other's work. Before telling the client about an update, I used the commit history and
+                the live site as a simple code review of what had changed. Managing the repository showed me why
+                version control matters on a team, which is the same idea as change control in my networking work.</p>
+        </section>
+
+        <!-- ================= JUNIOR DEVELOPER ================= -->
+        <section class="report-section">
+            <h2>Junior Developer Report</h2>
+            <p class="site-link">Site: <a href="https://johntkelley08-rgb.github.io/WDD130-Harper/storefront.html">Starforge Knights &ndash; Storefront Page</a> (Client: Jared Harper &middot; Lead: John Kelley)</p>
+            <p class="site-link">Site: <a href="https://stewiethegreat.github.io/wdd130-stewart/projects.html">Stewart Cyber &ndash; Projects Page</a> (Client: Austin Stewart &middot; Lead: Wilson Sofoifa)</p>
+
+            <h3>How did you communicate with your team lead? Were there any issues?</h3>
+            <p>I communicated with both leads, John Kelley and Wilson Sofoifa, through Microsoft Teams. Each lead gave
+                me repository access and told me which page to build. When my pages were done, I messaged them so they
+                could check the live site. There were no major issues. Like on my own team, having everything in a Teams
+                chat made it easy to confirm details such as file names and which stylesheet to use.</p>
+
+            <h3>Did you know what was expected of you for each site?</h3>
+            <p>Yes. For Starforge Knights I was assigned the Storefront page (storefront.html), which shows the
+                character figures for the Starforge Vanguard and the Hollow Crown Syndicate along with their prices,
+                vehicles, and membership tiers. For Stewart Cyber I was assigned a child page of Austin's cybersecurity
+                portfolio. On both teams I used the client's site plan for content and copied the lead's header, nav,
+                and footer so my page would fit into the rest of the site.</p>
+
+            <h3>Were you able to contribute to your sites?</h3>
+            <p>Yes. On both sites I wrote the HTML for my page, linked the team's shared stylesheet, and added the
+                styles my page needed. On the Storefront page, the main job was laying out many products cleanly, so I
+                arranged the items in a card grid that keeps the names, prices, and tiers easy to scan. I kept my added
+                CSS limited to my own page so it would not change how the lead's home page looked.</p>
+
+            <h3>Did you run into any issues with GitHub and adding your changes to the sites?</h3>
+            <p>The main thing I had to manage was working in someone else's repository while other people were pushing
+                at the same time. To avoid conflicts, I always pulled the latest version before making changes, worked
+                only on my own HTML file plus my own section of the stylesheet, and then committed and pushed. After
+                pushing, I checked the live GitHub Pages URL to make sure my page showed up and linked correctly from
+                the site's navigation.</p>
+        </section>
+
+        <!-- ================= GENERAL ================= -->
+        <section class="report-section">
+            <h2>General Experience and Reflections</h2>
+
+            <h3>What was the most challenging part of this project for you? Were you able to overcome it?</h3>
+            <p>The hardest part was juggling four projects and three roles at once. Each site had its own repository,
+                its own lead, its own stylesheet, and its own deadline, so it was easy to lose track of what was due
+                where. I handled it by keeping all project communication in Microsoft Teams, keeping a list of every
+                repository and live URL, and checking each live site after changes went out. By the end, all four sites
+                were complete and published.</p>
+
+            <h3>What did you enjoy most about this project?</h3>
+            <p>I enjoyed being the lead developer most. In my job I coordinate with partners and technical teams, so
+                breaking work into tasks, setting expectations, and delivering a finished product to a client felt very
+                close to real work. It was rewarding to send Cathy the final link and hear that she was happy with
+                it.</p>
+
+            <h3>What would you do differently if you could do the project again?</h3>
+            <p>As a lead, I would set up a short shared checklist at the start listing each page, its owner, and its
+                due date, so the whole team could see progress in one place. I would also write a short style guide at
+                the top of the shared stylesheet with the color variables, fonts, and naming rules, so junior developers
+                could add styles without having to ask how things were organized.</p>
+
+            <h3>What HTML and CSS skills did you grow during this project?</h3>
+            <p>This project made me use what I learned in class on real sites built by other people. In HTML, I got
+                better at semantic structure (header, nav, main, section, article, and footer) and at keeping that
+                structure identical across pages so a shared stylesheet works everywhere. In CSS, I practiced CSS Grid
+                for page and card layouts, custom properties (CSS variables) for a consistent color scheme, Google Fonts,
+                and media queries so layouts stack on smaller screens. I also learned how to write CSS that other people
+                can build on: grouping rules by section, commenting them, and targeting my own page's elements without
+                breaking someone else's. I used the same approach when I added the Client Report page to my own portal
+                and extended my existing stylesheet instead of starting over.</p>
+
+            <h3>Do you feel more confident in working on real-world projects after this experience? Explain.</h3>
+            <p>Yes. This project went beyond writing HTML and CSS. It covered working from a client's plan, leading a
+                small team, using GitHub so several people can work on one site safely, and publishing and sharing a
+                live product. Having been the client, the lead, and a team member, I understand what each role needs
+                from the others. I feel much more prepared to join or lead a real web project.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <p>&copy; 2026 Orlando Santiago III &middot; WDD 130</p>
+            <p>
+                <a href="index.html">Home</a> |
+                <a href="wwr/index.html">WWR</a> |
+                <a href="ice.html">ICE</a> |
+                <a href="about.html">About Me</a> |
+                <a href="client_report.html">Client Report</a>
+            </p>
+        </div>
+        <p>Last updated: <time datetime="2026-12-08">December 8, 2026</time></p>
+        <div>
+            <a href="https://facebook.com" target="_blank" rel="noopener"><img src="images/facebook.png" alt="Facebook" width="32" height="32"></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener"><img src="images/instagram.png" alt="Instagram" width="32" height="32"></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener"><img src="images/twitter.png" alt="Twitter" width="32" height="32"></a>
+        </div>
+    </footer>
+</body>
+</html>
