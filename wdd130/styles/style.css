@@ -1,7 +1,7 @@
 /* ==========================================================
    WDD 130 Portal Page - style.css
    Orlando Santiago III
-   Shared by index.html, ice.html, and about.html
+   Shared by index.html, ice.html, about.html, and client_report.html
    ========================================================== */
 
 /* ---------- Fonts (Google Fonts) ---------- */
@@ -127,7 +127,7 @@ nav ul {
     margin: 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(4, max-content);
+    grid-template-columns: repeat(5, max-content);
     gap: 0.5rem;
 }
 
@@ -603,6 +603,29 @@ tbody th {
     font-size: 0.95rem;
 }
 
+/* ---------- Client Report page ---------- */
+.report-section {
+    max-width: 900px;
+    background-color: var(--white);
+    border: 1px solid var(--cloud);
+    border-left: 5px solid var(--amber);
+    border-radius: var(--radius);
+    padding: 1.75rem 2rem;
+    box-shadow: var(--shadow);
+}
+
+.report-section h3 {
+    font-size: 1.1rem;
+    color: var(--teal);
+    margin-top: 1.5rem;
+    margin-bottom: 0.4rem;
+}
+
+.site-link {
+    font-family: var(--mono-font);
+    font-size: 0.9rem;
+}
+
 /* ---------- Responsive: under 900px everything stacks ---------- */
 @media (max-width: 900px) {
     header,
@@ -701,5 +724,9 @@ tbody th {
 
     #about-skills {
         overflow-x: auto;
+    }
+
+    .report-section {
+        padding: 1.25rem;
     }
 }
